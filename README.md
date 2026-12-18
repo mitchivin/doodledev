@@ -6,7 +6,7 @@ A visual design editor for the web. Draw shapes, paths, text and images on a can
 
 Currently in public preview. Free to use. Use a desktop browser; no account is needed.
 
-[![DoodleDev editor welcome screen with options to start a design, open a project or explore Game Boy Color and iPod presets](assets/doodledev-welcome-1920x1080.png)](https://doodledev.app/)
+[![DoodleDev editor welcome screen with options to start a design, open a project or pick one of eleven presets, including Calculator, Game Boy and iPod](assets/doodledev-welcome-1920x1080.webp)](https://doodledev.app/)
 
 ## Features
 
@@ -18,10 +18,10 @@ Currently in public preview. Free to use. Use a desktop browser; no account is n
 - **Layers and files.** Manage layers and groups, then save a local `.doodle` file to return to later. In Chrome and Edge, Save writes back to the same file.
 - **Recovery.** Unsaved work comes back if the tab closes.
 - **Command palette.** Press Ctrl+K (Cmd+K on Mac) to find any command.
-- **Presets.** Explore the Game Boy Color, iPod Classic and iPod (Gen 1) presets, or begin with a blank canvas.
+- **Presets.** Start from one of eleven editable presets, including Game Boy, Game Boy Color, iPod Classic, iPod (Gen 1), PSP-3000, Calculator, Event Poster and Weather Card, or begin with a blank canvas.
 - **Export.** Preview and download standalone HTML and CSS or a Web Component, with no framework required. Designs with images or fonts download as a ZIP.
 
-![Game Boy Color with its display selected and screen group expanded in Layers](assets/game-boy-color-screen-editor-1920x1080.png)
+![Game Boy Color with its display selected and screen group expanded in Layers](assets/game-boy-color-screen-editor-1920x1080.webp)
 
 ## Get started
 
@@ -31,7 +31,7 @@ Currently in public preview. Free to use. Use a desktop browser; no account is n
 
 Exports contain the visual design. Interactive behaviour can be added separately when you use it in a site.
 
-![iPod Classic design in DoodleDev's HTML export preview](assets/ipod-classic-export-1920x1080.png)
+![iPod Classic design in DoodleDev's HTML export preview](assets/ipod-classic-export-1920x1080.webp)
 
 This repository contains public product information. The application source is not published here.
 
@@ -43,11 +43,15 @@ This repository contains public product information. The application source is n
 
 ## Related
 
+- [PSP](https://github.com/mitchivin/psp)
+- [Game Boy](https://github.com/mitchivin/game-boy)
+- [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
-- [Game Boy Color](https://github.com/mitchivin/game-boy-color)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
+- [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
 - [MitchIvin XP](https://mitchivin.com/)
 
