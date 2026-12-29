@@ -18,7 +18,7 @@ Currently in public preview. Free to use. Use a desktop browser; no account is n
 - **Layers and files.** Manage layers and groups, then save a local `.doodle` file to return to later. In Chrome and Edge, Save writes back to the same file.
 - **Recovery.** Unsaved work comes back if the tab closes.
 - **Command palette.** Press Ctrl+K (Cmd+K on Mac) to find any command.
-- **Presets.** Start from one of eleven editable presets, including Game Boy, Game Boy Color, iPod Classic, iPod (Gen 1), PSP-3000, Calculator, Event Poster and Weather Card, or begin with a blank canvas.
+- **Presets.** Start from one of twelve editable presets, including Game Boy, Game Boy Color, iPod Classic, iPod (Gen 1), PSP-3000, Calculator, Event Poster and Weather Card, or begin with a blank canvas.
 - **Export.** Preview and download standalone HTML and CSS or a Web Component, with no framework required. Designs with images or fonts download as a ZIP.
 
 ![Game Boy Color with its display selected and screen group expanded in Layers](assets/game-boy-color-screen-editor-1920x1080.webp)
@@ -49,6 +49,7 @@ This repository contains public product information. The application source is n
 - [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
+- [Kindle Keyboard](https://github.com/mitchivin/kindle-keyboard)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
 - [Rugby 08](https://github.com/mitchivin/rugby08)
