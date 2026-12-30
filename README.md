@@ -2,11 +2,11 @@
 
 A visual design editor for the web. Draw shapes, paths, text and images on a canvas, then export your design as standalone HTML and CSS or a Web Component.
 
-**[Explore DoodleDev](https://doodledev.app/about/) · [Open Editor](https://doodledev.app/)**
+**[Explore DoodleDev](https://doodledev.app/) · [Open Editor](https://doodledev.app/editor/)**
 
 Currently in public preview. Free to use. Use a desktop browser; no account is needed.
 
-[![DoodleDev editor welcome screen with options to start a design, open a project or pick one of eleven presets, including Calculator, Game Boy and iPod](assets/doodledev-welcome-1920x1080.webp)](https://doodledev.app/)
+[![DoodleDev editor welcome screen with options to start a design, open a project or pick one of eleven presets, including Calculator, Game Boy and iPod](assets/doodledev-welcome-1920x1080.webp)](https://doodledev.app/editor/)
 
 ## Features
 
@@ -25,7 +25,7 @@ Currently in public preview. Free to use. Use a desktop browser; no account is n
 
 ## Get started
 
-1. Open [doodledev.app](https://doodledev.app/) on your desktop.
+1. Open [doodledev.app/editor](https://doodledev.app/editor/) on your desktop.
 2. Choose a preset or a blank canvas and start designing.
 3. Select **Code Preview** to review your design, choose an export format, and download it.
 
